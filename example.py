@@ -1,5 +1,5 @@
 def main():
-  str = "Hello World!"
+  str = "Change"
   print(str)
 
 if __name__ == '__main__':
